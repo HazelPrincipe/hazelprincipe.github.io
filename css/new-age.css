@@ -71,6 +71,10 @@ p.text {
   color: #2F195F;
 }
 
+.max-250 {
+  max-width: 500px;
+}
+
 p.text-sm{
   font-size: 14px;
   color: #505050;
